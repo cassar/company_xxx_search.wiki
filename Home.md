@@ -1,6 +1,4 @@
-# Welcome to the company_xxx_search wiki!
-
-## The Problem
+# The Problem
 
 **Given an arbitrary number of queries and pages, return a maximum 5 results**
 
@@ -24,22 +22,22 @@
     is the number of the query.
   - and page number of the form Qn where n is the number of the page.
 
-## Enhancements
+# Enhancements
 
-### Accuracy
+## Accuracy
 
 - Would be better to filter out any repeating elements in a given notation.
 
-### Extendability
+## Extendability
 
 - Results (r) could be a variable that defaults to 5.
 - N could be the maximum length of either the query or page classification
   arrays.
 
-### Performance
+## Performance
 
 - Comparing the shorter string against the longer string to have less iterations.
 
-### Security
+## Security
 
 - Add a filter out special characters
