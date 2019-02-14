@@ -26,14 +26,20 @@
 
 ## Enhancements
 
+### Accuracy
+
+- Would be better to filter out any repeating elements in a given notation.
+
+### Extendability
+
 - Results (r) could be a variable that defaults to 5.
 - N could be the maximum length of either the query or page classification
   arrays.
-- For increased performance we should be comparing the shorter string against
-  the longer string to have less iterations.
 
-## Questions
+### Performance
 
-- Is there anything in the spec about whether their could be duplicates of
-  elements in either the Classification or Query arrays.
-- Should we ignore case? Yes
+- Comparing the shorter string against the longer string to have less iterations.
+
+### Security
+
+- Add a filter out special characters
