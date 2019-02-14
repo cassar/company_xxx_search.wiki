@@ -1,13 +1,11 @@
-# Result
-
-## Instance Variables
+# Instance Variables
 
 - A Query object.
 - All Classification objects.
 
-## Methods
+# Methods
 
-### Compile
+## Compile
 
 - Check the Query against all the Classifications.
 - Organise the non zero scores.
@@ -22,7 +20,7 @@ def compile
 end
 ```
 
-### to_s
+## to_s
 
 Output to a form to be outputted.
 
